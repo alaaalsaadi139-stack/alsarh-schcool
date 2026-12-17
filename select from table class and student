@@ -1,0 +1,65 @@
+SQL> SELECT * FROM CLASSES;
+
+  CLASS_ID CLASS_NAME                     GRADE_LEVEL
+---------- ------------------------------ -----------
+         1 Class A                                  1
+         2 Class B                                  2
+         3 Class C                                  3
+         4 Class D                                  4
+         5 Class E                                  5
+         6 Class F                                 11
+
+6 rows selected.
+
+
+
+SQL> SELECT TABLE_NAME
+  2  FROM USER_TABLES
+  3  WHERE TABLE_NAME IN ('STUDENTS','CLASSES');
+
+TABLE_NAME
+------------------------------
+CLASSES
+STUDENTS
+
+SQL> SELECT * FROM STUDENTS;
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL   CLASS_ID
+----------- ----------
+12f234
+ahmed ali
+          2          1
+
+12f235
+sara ahmed
+          3          3
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL   CLASS_ID
+----------- ----------
+
+12f236
+maryam said
+          6          4
+
+12f237
+alaa yahya
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL   CLASS_ID
+----------- ----------
+          8          5
+
+12f238
+shahad ali
+         11          6
