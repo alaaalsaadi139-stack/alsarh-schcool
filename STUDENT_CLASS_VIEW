@@ -1,0 +1,86 @@
+SQL> CREATE OR REPLACE VIEW STUDENT_CLASS_VIEW AS
+  2  SELECT STUDENTS.STUDENT_ID,
+  3         STUDENTS.STUDENT_NAME,
+  4         STUDENTS.GRADE_LEVEL,
+  5         CLASSES.CLASS_NAME
+  6  FROM STUDENTS, CLASSES
+  7  WHERE STUDENTS.CLASS_ID = CLASSES.CLASS_ID;
+
+View created.
+
+SQL> SELECT * FROM STUDENT_CLASS_VIEW;
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL CLASS_NAME
+----------- ------------------------------
+12f234
+ahmed ali
+          2 Class A
+
+12f235
+sara ahmed
+          3 Class C
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL CLASS_NAME
+----------- ------------------------------
+
+12f236
+maryam said
+          6 Class D
+
+12f237
+alaa yahya
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL CLASS_NAME
+----------- ------------------------------
+          8 Class E
+
+
+SQL> SELECT * FROM STUDENT_CLASS_VIEW;
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL CLASS_NAME
+----------- ------------------------------
+12f234
+ahmed ali
+          2 Class A
+
+12f235
+sara ahmed
+          3 Class C
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL CLASS_NAME
+----------- ------------------------------
+
+12f236
+maryam said
+          6 Class D
+
+12f237
+alaa yahya
+
+STUDENT_ID
+--------------------
+STUDENT_NAME
+--------------------------------------------------------------------------------
+GRADE_LEVEL CLASS_NAME
+----------- ------------------------------
+          8 Class E
